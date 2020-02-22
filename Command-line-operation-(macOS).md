@@ -1,8 +1,8 @@
 ## Launch the media player
 
-On macOS, the media player can be run from the terminal or a bash script with the `open` command. Just give the path to the macOS application bundle (`.app`) as an argument. Because the application name `SeeVR Player` has a space in it, be sure to wrap the path with quotes, which causes path names that include spaces to be interpreted as one continuous name. For file paths that don't include any spaces, the quotes are redundant.
+On macOS, the media player can be run from the terminal or shell script with the `open` command. Just give the path to the macOS application bundle (`.app`) as an argument. Because the application name `SeeVR Player` has a space in it, be sure to wrap the path with quotes, which causes path names that include spaces to be interpreted as one continuous name. For file paths that don't include any spaces, the quotes are redundant.
 
-With the media player installed in the macOS root `Applications` directory, run it from the terminal or a bash (`.sh`) script using:
+With the media player installed in the macOS root `Applications` directory, run it from the terminal or shell script using:
 
 ```bash
 open '/Applications/SeeVR Player.app'
